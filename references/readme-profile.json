@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 079｜Pen-and-Wash Journal: turns the structure, space and action of a photo into an unfinished pen-and-wash sketch where long straight perspective lines, folded contours and horizontal, vertical and diagonal axes build a geometric skeleton, while free organic curves from people, plants, animals, clouds or water break it up; lines are thin, loose and uneven with searching, repeated and broken strokes, a few transparent watercolour touches from the photo's most recognisable colours appear only where needed, the subject sits off-centre on large near-white paper, and a few words in fine editorial type run along perspective lines or open space. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-079 or asks for pen-and-wash, ink and watercolour travel sketch or architectural urban sketch from a photo.",
-  "short_description": "钢笔淡彩志：几何直线搭骨架、自由曲线添手感，再点几处淡彩，画成一页未完成的现场速写",
+  "short_description": "出头细墨线·钢笔淡彩·画刊排版稿：几何直线搭骨架、自由曲线添手感，再点几处淡彩，画成一页未完成的现场速写",
   "zh-CN": {
-    "name": "钢笔淡彩志",
+    "name": "出头细墨线·钢笔淡彩·画刊排版稿",
+    "old_name": "钢笔淡彩志",
+    "open": "草稿辅助线先别擦。留着画出头的细黑线，再薄扫几笔淡彩，就是这款画风。",
+    "points": [
+      {
+        "title": "小字底下借来一粒红",
+        "text": "红苹果那张，右侧小字底下点着一粒小米大的红点。这抹红从果皮借来，落在右上角跟苹果呼应。右边空着的地方，有它撑着就不显得单薄了。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "省掉长名单，框成观察表",
+        "text": "草莓音乐节那张，粗黑标题换成了几个手写字，右侧长名单也不见了。省掉这些密字，九颗果子占住了画面中间。纵横细线把它们框进方格，像排成了一张观察表。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "写提示词时定好取舍：细墨线冲出边缘搭骨架，淡彩多半往主体上薄涂。整张纸至少空出一半，直线撑住秩序，纸白透着气，画得再松也不乱。",
+    "trick_prompt": "米白纸面钢笔淡彩速写，细黑折线与出头长直线搭骨架，留重复草稿线；取原图主色薄涂局部水彩，省去背景留大半纸白。",
+    "when": "轮廓利落、带着明快颜色的照片：水果、桌上的老物件、建筑，或者字太满的海报。",
     "tagline": "用几何直线、自由墨线和几处淡彩，把照片画成一页像在现场画到一半的速写。",
     "look": "长长的透视直线、折线轮廓和横竖斜的轴线先搭出空间骨架，建筑和器物只抓最有力的直线与转折；人物、植物、云或水面用自由的曲线打破这种秩序。线条纤细、松散、不均匀，留着寻找线、重复线和断线，边缘像没画完。只在必要的地方点几处透明水彩，颜色取自照片里最好认的颜色，可以越线、留水痕。主体偏在一边，大片接近白色的纸面当作天空和空气，几行纤细的编辑字体沿透视线或留白排开。",
     "traits": ["强几何骨架", "自由有机曲线", "钢笔淡彩", "未完成感", "大面积纸白", "编辑式图文"],

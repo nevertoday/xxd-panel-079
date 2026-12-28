@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-079"
-  short_description: "钢笔淡彩志：几何直线搭骨架、自由曲线添手感，再点几处淡彩，画成一页未完成的现场速写"
+  short_description: "出头细墨线·钢笔淡彩·画刊排版稿：几何直线搭骨架、自由曲线添手感，再点几处淡彩，画成一页未完成的现场速写"
   default_prompt: "Use $xxd-panel-079 to turn my photo into Pen-and-Wash Journal artwork."
 
 policy:
