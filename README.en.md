@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 079｜Pen-and-Wash Journal
+# XXD Panel 079｜Overshooting Ink Lines · Pen and Wash · Magazine Layout
 
 **Draws your photo as a half-finished on-site sketch of geometric lines, free ink and a few light washes.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Don't rub out the rough guide lines. Keep the fine black ink lines overshooting the edges, add a few light washes, and you've got this pen-and-wash look.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="A borrowed red dot under the text"><br><strong>A borrowed red dot under the text</strong><br>On the red apple one, a red dot the size of a millet grain sits under the small text on the right. Borrowed from the apple's skin, that touch of red sits in the upper right to echo the fruit. It anchors the empty space there, so the right side doesn't feel bare.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Drop the long list, frame an observation sheet"><br><strong>Drop the long list, frame an observation sheet</strong><br>On the Strawberry Music Festival poster, the heavy black headline gives way to a few handwritten words, and the long list on the right is gone. Clearing away all that dense text lets the nine fruits claim the centre of the page. Fine vertical and horizontal lines box them into squares, making the layout look like an observation sheet.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Set clear priorities in your prompt: let fine ink lines overshoot the edges to build the skeleton, and keep the light washes thin, mostly on the subject. Leave at least half the sheet blank. The straight lines keep things orderly while the white of the paper lets everything breathe, so the sketch stays tidy no matter how loose it looks.
+
+Copy this line:
+
+> Pen-and-wash sketch on off-white paper, with fine black angular lines and long straight lines overshooting the edges to build the skeleton, keeping exploratory repeated sketch lines; apply thin, selective watercolour washes using the source image's main colours, remove the background, and leave most of the paper white.
+
+**When to use it:** Photos with clean outlines and bright colours: fruit, old objects on a table, buildings, or posters packed with too much text.
+
+**Formerly:** Pen-and-Wash Journal<br>**Keywords:** Strong geometric skeleton · Free organic curves · Pen and wash · Unfinished feel · Wide paper white · Editorial text
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 079 prompt.
 
-- **What it looks like:** Long straight perspective lines, folded outlines and horizontal, vertical and diagonal axes build the spatial skeleton, catching only the strongest straight edges and turns of buildings and objects, while people, plants, clouds or water break that order with free curves. Lines are thin, loose and uneven, with searching, repeated and broken strokes and edges that look unfinished. Transparent watercolour appears only where needed, in the photo's most recognisable colours, allowed to cross lines and leave water marks. The subject sits to one side, wide near-white paper stands in for sky and air, and a few lines of fine editorial type run along perspective lines or open space.
-- **Keywords:** Strong geometric skeleton · Free organic curves · Pen and wash · Unfinished feel · Wide paper white · Editorial text
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

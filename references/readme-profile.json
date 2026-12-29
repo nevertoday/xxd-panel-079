@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 079｜Pen-and-Wash Journal: turns the structure, space and action of a photo into an unfinished pen-and-wash sketch where long straight perspective lines, folded contours and horizontal, vertical and diagonal axes build a geometric skeleton, while free organic curves from people, plants, animals, clouds or water break it up; lines are thin, loose and uneven with searching, repeated and broken strokes, a few transparent watercolour touches from the photo's most recognisable colours appear only where needed, the subject sits off-centre on large near-white paper, and a few words in fine editorial type run along perspective lines or open space. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-079 or asks for pen-and-wash, ink and watercolour travel sketch or architectural urban sketch from a photo.",
+  "skill_description": "XXD Panel 079｜Overshooting Ink Lines · Pen and Wash · Magazine Layout: turns the structure, space and action of a photo into an unfinished pen-and-wash sketch where long straight perspective lines, folded contours and horizontal, vertical and diagonal axes build a geometric skeleton, while free organic curves from people, plants, animals, clouds or water break it up; lines are thin, loose and uneven with searching, repeated and broken strokes, a few transparent watercolour touches from the photo's most recognisable colours appear only where needed, the subject sits off-centre on large near-white paper, and a few words in fine editorial type run along perspective lines or open space. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-079 or asks for pen-and-wash, ink and watercolour travel sketch or architectural urban sketch from a photo.",
   "short_description": "出头细墨线·钢笔淡彩·画刊排版稿：几何直线搭骨架、自由曲线添手感，再点几处淡彩，画成一页未完成的现场速写",
   "zh-CN": {
     "name": "出头细墨线·钢笔淡彩·画刊排版稿",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Pen-and-Wash Journal",
+    "name": "Overshooting Ink Lines · Pen and Wash · Magazine Layout",
+    "old_name": "Pen-and-Wash Journal",
+    "open": "Don't rub out the rough guide lines. Keep the fine black ink lines overshooting the edges, add a few light washes, and you've got this pen-and-wash look.",
+    "points": [
+      {
+        "title": "A borrowed red dot under the text",
+        "text": "On the red apple one, a red dot the size of a millet grain sits under the small text on the right. Borrowed from the apple's skin, that touch of red sits in the upper right to echo the fruit. It anchors the empty space there, so the right side doesn't feel bare.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "Drop the long list, frame an observation sheet",
+        "text": "On the Strawberry Music Festival poster, the heavy black headline gives way to a few handwritten words, and the long list on the right is gone. Clearing away all that dense text lets the nine fruits claim the centre of the page. Fine vertical and horizontal lines box them into squares, making the layout look like an observation sheet.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "Set clear priorities in your prompt: let fine ink lines overshoot the edges to build the skeleton, and keep the light washes thin, mostly on the subject. Leave at least half the sheet blank. The straight lines keep things orderly while the white of the paper lets everything breathe, so the sketch stays tidy no matter how loose it looks.",
+    "trick_prompt": "Pen-and-wash sketch on off-white paper, with fine black angular lines and long straight lines overshooting the edges to build the skeleton, keeping exploratory repeated sketch lines; apply thin, selective watercolour washes using the source image's main colours, remove the background, and leave most of the paper white.",
+    "when": "Photos with clean outlines and bright colours: fruit, old objects on a table, buildings, or posters packed with too much text.",
     "tagline": "Draws your photo as a half-finished on-site sketch of geometric lines, free ink and a few light washes.",
     "look": "Long straight perspective lines, folded outlines and horizontal, vertical and diagonal axes build the spatial skeleton, catching only the strongest straight edges and turns of buildings and objects, while people, plants, clouds or water break that order with free curves. Lines are thin, loose and uneven, with searching, repeated and broken strokes and edges that look unfinished. Transparent watercolour appears only where needed, in the photo's most recognisable colours, allowed to cross lines and leave water marks. The subject sits to one side, wide near-white paper stands in for sky and air, and a few lines of fine editorial type run along perspective lines or open space.",
     "traits": ["Strong geometric skeleton", "Free organic curves", "Pen and wash", "Unfinished feel", "Wide paper white", "Editorial text"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "ペン淡彩手帳",
-    "tagline": "幾何学的な直線、自由な墨線、数か所の淡彩で、写真を現場で描きかけたようなスケッチにします。",
+    "name": "はみ出す細いインク線・ペンと淡彩・雑誌のレイアウト稿",
+    "old_name": "ペン淡彩手帳",
+    "open": "下書きの補助線は、消さずに残しておきます。はみ出す細い黒インクの線に、淡彩を薄くさらっとのせたのが、この作風です。",
+    "points": [
+      {
+        "title": "小さな文字の下に添えた1粒の赤",
+        "text": "赤いリンゴの1枚では、右側の小さな文字の下に、あわ粒ほどの赤い点が1つ打ってあります。この赤はリンゴの皮から借りてきた色で、右上から下のリンゴと呼応しています。ぽっかり空いた右側の余白も、この1点が支えてくれるおかげで寂しく見えません。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "長いリストを省いて、観察表に",
+        "text": "「Strawberry Music Festival」の1枚では、太くて黒いタイトルが手書き風の短いフレーズに変わり、右側にあった長いリストも消えています。ぎっしり詰まった文字を省いたことで、9つの果物が画面の中央をしっかり占めています。縦と横の細いインク線でマス目のように区切られ、まるで観察表のように並んでいます。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "プロンプトを書くときは、何を残して何を省くかをはっきり決めておきます。細いインク線を輪郭からはみ出させて骨組みをつくり、淡彩は主役を中心に薄くのせます。紙の半分以上を余白にしておけば、直線が秩序を支え、紙白が風通しをつくってくれるので、線がどれだけゆるくても散らかりません。",
+    "trick_prompt": "オフホワイトの紙面に描いたペンと淡彩のスケッチ。角ばった細い黒インクの線とはみ出す長い直線で骨組みをつくり、重ねて引いた下書き線を残す。元画像の主な色を使って透明水彩を部分的に薄くのせ、背景を省いて大半を紙白のまま残す。",
+    "when": "輪郭がはっきりしていて、色が明るい写真に向いています。果物やテーブルの上の古い小物、建築、文字が詰まりすぎたポスターなどに使えます。",
+    "tagline": "幾何学的な直線と自由なインク線、数か所の淡彩で、写真をその場で描いている途中のような1枚のスケッチにします。",
     "look": "長い遠近法の直線、折れ線の輪郭、縦・横・斜めの軸線がまず空間の骨組みをつくり、建物や器物はいちばん力のある直線と曲がり角だけをとらえます。人物、植物、雲、水面は自由な曲線でその秩序を崩します。線は細くゆるく不揃いで、探り線、重ね線、途切れた線が残り、縁は描きかけのようです。透明水彩は必要な所にだけ、写真でいちばん見分けやすい色で置き、線からはみ出したり水の跡を残したりします。主役は片側に寄り、ほぼ白の紙が空や空気の役を担い、細い編集書体の数行が遠近線や余白に沿って並びます。",
-    "traits": ["強い幾何学の骨組み", "自由な有機的曲線", "ペン淡彩", "描きかけの感じ", "広い紙の白", "編集的な文字組み"],
+    "traits": ["はっきりした幾何学の骨組み", "自由で有機的な曲線", "ペンと淡彩", "描きかけの風合い", "広い紙白", "雑誌風の紙面レイアウト"],
     "good": [
       "遠近や構造の強い建物や通り：古い路地、教会、駅のホーム、階段",
       "旅先の現場の場面：広場の人々、橋と川、カフェのテラス席",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "펜 담채 저널",
-    "tagline": "기하학적 직선과 자유로운 먹선, 몇 군데 담채로 사진을 현장에서 그리다 만 듯한 스케치로 만듭니다.",
+    "name": "삐져나온 가는 잉크선 · 펜과 담채 · 화보 편집 시안",
+    "old_name": "펜 담채 저널",
+    "open": "밑그림 보조선은 아직 지우지 마세요. 밖으로 삐져나온 가는 검은 잉크선을 남기고 담채를 얇게 몇 번 얹으면, 그게 바로 이 펜과 담채 화풍이에요.",
+    "points": [
+      {
+        "title": "작은 글씨 아래 빌려 온 빨간 점",
+        "text": "빨간 사과 그림을 보면, 오른쪽 작은 글씨 아래에 좁쌀만 한 빨간 점이 콕 찍혀 있어요. 사과 껍질에서 빌려 온 이 빨간빛이 오른쪽 위에 자리 잡아 사과와 색을 맞춰 줘요. 오른쪽의 빈 공간도 이 점 하나가 잡아 주니까 휑해 보이지 않아요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "긴 명단은 빼고 관찰표로",
+        "text": "스트로베리 뮤직 페스티벌 그림에서는 굵고 검은 제목이 손글씨 몇 단어로 바뀌었고, 오른쪽의 긴 명단도 싹 사라졌어요. 빽빽하던 글자를 덜어 내자 과일 아홉 개가 화면 한가운데를 시원하게 차지해요. 가로세로 가는 선으로 네모 칸을 쳐 두니, 마치 한 장의 관찰표처럼 보여요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "프롬프트를 쓸 때는 덜고 남길 것부터 정하세요. 가는 잉크선은 가장자리 밖으로 삐져나오게 그어 뼈대를 세우고, 담채는 주로 피사체에만 얇게 얹는 거예요. 종이의 절반 이상을 비워 두면 직선이 질서를 잡아 주고 흰 여백으로 숨통이 트여서, 아무리 느슨하게 그려도 흐트러지지 않아요.",
+    "trick_prompt": "미색 종이 위 펜과 담채 스케치. 가늘고 꺾인 검은 잉크선과 밖으로 삐져나온 긴 직선으로 뼈대를 세우고 겹쳐 그은 밑그림 선을 남김. 원본의 주색을 뽑아 일부에만 얇게 수채 채색하고, 배경은 생략해 종이 여백을 절반 넘게 남김.",
+    "when": "윤곽이 또렷하고 색이 밝고 산뜻한 사진: 과일, 책상 위 오래된 물건, 건축물, 또는 글자가 지나치게 빽빽한 포스터.",
+    "tagline": "기하학적 직선과 자유로운 잉크선, 몇 군데 얹은 담채로 사진을 현장에서 그리다 만 듯한 스케치 한 장으로 옮깁니다.",
     "look": "긴 투시 직선, 꺾인 윤곽, 가로·세로·사선 축이 먼저 공간의 뼈대를 세우고, 건물과 사물은 가장 힘 있는 직선과 꺾임만 잡습니다. 사람, 식물, 구름, 수면은 자유로운 곡선으로 그 질서를 깨뜨립니다. 선은 가늘고 느슨하며 고르지 않고, 더듬는 선, 겹친 선, 끊긴 선이 남아 가장자리가 미완성처럼 보입니다. 투명 수채는 꼭 필요한 곳에만 사진에서 가장 알아보기 쉬운 색으로 얹고, 선을 넘거나 물 자국이 남아도 괜찮습니다. 주인공은 한쪽으로 치우치고, 거의 흰 종이가 하늘과 공기를 대신하며, 가는 편집 서체 몇 줄이 투시선이나 여백을 따라 놓입니다.",
-    "traits": ["강한 기하 골격", "자유로운 유기적 곡선", "펜 담채", "미완성의 느낌", "넓은 종이 흰빛", "편집식 글자 배치"],
+    "traits": ["강한 기하학적 뼈대", "자유로운 유기적 곡선", "펜과 담채", "미완성 느낌", "넓은 종이 여백", "에디토리얼 레이아웃"],
     "good": [
       "투시와 구조가 강한 건물과 거리: 오래된 골목, 교회, 기차역 플랫폼, 계단",
       "여행지의 현장 장면: 광장의 사람들, 다리와 강, 카페 테라스 자리",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "دفتر القلم والألوان الخفيفة",
-    "tagline": "يرسم صورتك مخطّطاً ميدانياً نصف مكتمل من خطوط هندسية وحبر حرّ وبضع لمسات مائية خفيفة.",
+    "name": "خطوط تتجاوز الحواف · حبر وألوان مائية خفيفة · تخطيط مجلة",
+    "old_name": "دفتر القلم والألوان الخفيفة",
+    "open": "لا تمحُ خطوط المسودة بعد. اترك الخطوط السوداء الرفيعة تتجاوز الحواف، وأضف بضع لمسات لونية رقيقة؛ هذا بالضبط هو الأسلوب.",
+    "points": [
+      {
+        "title": "نقطة حمراء مستعارة تحت النص",
+        "text": "في صورة التفاحة الحمراء، تستقر نقطة حمراء بحجم رأس دبوس أسفل النص الصغير على اليمين. هذا اللون مستعار من قشر التفاحة، ووُضع في الزاوية اليمنى العليا ليتناغم معها. بوجود هذه النقطة وحدها، تتماسك المساحة البيضاء على اليمين فلا تبدو خاوية أو ضعيفة.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "بلا قائمة طويلة، في جدول رصد",
+        "text": "في صورة مهرجان الفراولة للموسيقى، حلّت بضع كلمات بخط اليد محلّ العنوان الأسود العريض، واختفت القائمة الطويلة على اليمين. بعد حذف هذا النص المزدحم، شغلت الثمار التسع وسط اللوحة. تحيط بها خطوط رفيعة أفقية وعمودية تحصرها في مربعات، فتبدو كأنها مرتّبة في جدول رصد.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "عند كتابة الموجّه، حدّد ما تُبقيه وما تحذفه: خطوط الحبر الرفيعة تتجاوز الحواف لتبني الهيكل، بينما تُوضع الألوان المائية الخفيفة بطبقة رقيقة على العنصر الرئيسي في الأغلب. اترك نصف مساحة الورقة على الأقل بيضاء؛ فالخطوط المستقيمة تحفظ النظام، وبياض الورق يمنح الصورة متنفساً، فلا تبدو فوضوية مهما كانت اللمسة حرة.",
+    "trick_prompt": "اسكتش حبر وألوان مائية خفيفة على ورق عاجي فاتح، خطوط سوداء رفيعة ذات زوايا وخطوط مستقيمة طويلة تتجاوز الحواف تبني الهيكل، مع الإبقاء على خطوط المسودة المكررة؛ استخرج الألوان الرئيسية من الصورة الأصلية وطبّقها بطبقة رقيقة من الألوان المائية في مواضع محدودة، واحذف الخلفية واترك معظم الورقة بيضاء.",
+    "when": "صور ذات محيط شكل واضح وألوان مشرقة: فواكه، أو أغراض قديمة على طاولة، أو مبانٍ، أو ملصقات مزدحمة بالنصوص.",
+    "tagline": "يرسم صورتك كصفحة اسكتش ميداني نصف مكتمل بخطوط هندسية مستقيمة وخطوط حبر حرة وبضع لمسات من الألوان المائية الخفيفة.",
     "look": "تبني خطوط المنظور المستقيمة الطويلة والمحيطات المنكسرة والمحاور الأفقية والعمودية والمائلة هيكلَ المكان أولاً، فلا تلتقط من المباني والأشياء إلا أقوى الحواف المستقيمة والانعطافات، بينما تكسر الشخصيات والنباتات والغيوم والماء هذا النظام بمنحنيات حرّة. الخطوط رفيعة مرتخية غير منتظمة، فيها خطوط تتلمّس طريقها ومكررة ومتقطعة، وحواف تبدو غير مكتملة. لا تظهر الألوان المائية الشفافة إلا حيث تلزم، بأوضح ألوان الصورة، ولا بأس أن تتجاوز الخطوط وتترك آثار ماء. يقف العنصر في جانب، ويقوم الورق القريب من الأبيض مقام السماء والهواء، وتمتد بضعة أسطر بحرف تحريري رفيع على خطوط المنظور أو في الفراغ.",
-    "traits": ["هيكل هندسي قوي", "منحنيات عضوية حرّة", "قلم وألوان مائية", "إحساس بعدم الاكتمال", "بياض ورق واسع", "نص تحريري"],
+    "traits": ["هيكل هندسي قوي", "منحنيات عضوية حرة", "حبر وألوان مائية خفيفة", "طابع غير مكتمل", "بياض ورق واسع", "نص وصور بأسلوب تحريري"],
     "good": [
       "مبانٍ وشوارع ذات منظور قوي: أزقة قديمة، كنيسة، رصيف محطة، درج",
       "مشاهد سفر ميدانية: أشخاص في ساحة، جسر فوق نهر، طاولات مقهى في الهواء الطلق",
